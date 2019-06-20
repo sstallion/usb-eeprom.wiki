@@ -10,7 +10,7 @@ size for EP 1 OUT should be sized according to the largest supported page size.
 EP 1 IN sizing is less critical, however larger sizes will yield better read
 performance. It is suggested that the same value be used for both endpoints.
 
-The github.com/sstallion/go/eeprom package can be considered a reference
+The github.com/sstallion/go-eeprom package can be considered a reference
 implementation for interacting with a conforming device.
 
 ## Commands
@@ -62,4 +62,4 @@ A device reset may be issued to abort the current command. Resets should be
 issued following a failed transfer to clear device state.
 
 ---
-1. <http://godoc.org/github.com/sstallion/go/eeprom>
+1. <http://godoc.org/github.com/sstallion/go-eeprom>
